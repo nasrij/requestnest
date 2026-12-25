@@ -1,3 +1,4 @@
+import org.jetbrains.intellij.platform.gradle.IntelliJPlatformType
 import org.jetbrains.kotlin.gradle.dsl.JvmDefaultMode
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
@@ -60,6 +61,9 @@ intellijPlatform {
         channels = listOf(project.extra["releaseChannel"] as String)
     }
     pluginVerification {
-        ides { recommended() }
+        // Not recommended(): that downloads more IDEs than fit on a GitHub runner.
+        ides {
+            setting("verifyVersions").get().split(',').forEach { create(IntelliJPlatformType.IntellijIdea, it.trim()) }
+        }
     }
 }
