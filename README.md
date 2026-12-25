@@ -56,3 +56,7 @@ Requires JDK 21.
 
 Postman's JavaScript scripts are kept for export but not run. There is no OAuth 2 flow, WebSocket, gRPC, mock server
 or cloud sync.
+
+## Licence
+
+All rights reserved. The code is public to read, but it is not open source. See [LICENSE](LICENSE).
