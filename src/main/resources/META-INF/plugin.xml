@@ -1,0 +1,36 @@
+<idea-plugin>
+  <!-- Never change the id after the first upload: the Marketplace would see another plugin. -->
+  <id>dev.requestnest</id>
+  <name>RequestNest – REST API Client</name>
+  <!-- Gradle adds the version, vendor, IDE range and change notes. -->
+  <description><![CDATA[
+    <p>Send and test HTTP requests without leaving the IDE.</p>
+    <ul>
+      <li>Collections with folders, shared auth and variables, kept in the project or available in all projects</li>
+      <li>Environments, with secrets in the IDE password store</li>
+      <li>Params, headers, JSON, XML, form, multipart, GraphQL and file bodies</li>
+      <li>Response checks, values saved for later requests, and a collection runner</li>
+      <li>Import and export of Postman collections and environments, cURL import and code snippets</li>
+    </ul>
+  ]]></description>
+
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.modules.json</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <toolWindow id="RequestNest" anchor="left" secondary="false" icon="/icons/requestnest.svg" factoryClass="dev.requestnest.ide.RequestNestToolWindow"/>
+    <fileEditorProvider implementation="dev.requestnest.ide.RequestEditorProvider"/>
+    <notificationGroup id="RequestNest" displayType="BALLOON"/>
+  </extensions>
+
+  <actions>
+    <group id="RequestNest.Tools" text="RequestNest" popup="true" icon="/icons/requestnest.svg">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <action id="RequestNest.NewRequest" class="dev.requestnest.ide.NewRequestAction" text="New API Request" description="Open an empty HTTP request"/>
+      <action id="RequestNest.ImportCurl" class="dev.requestnest.ide.ImportCurlAction" text="Import cURL…" description="Turn a cURL command into a request"/>
+    </group>
+    <action id="RequestNest.OpenSelectedCurl" class="dev.requestnest.ide.OpenSelectedCurlAction" text="Open cURL in RequestNest" icon="/icons/requestnest.svg">
+      <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+    </action>
+  </actions>
+</idea-plugin>

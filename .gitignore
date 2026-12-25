@@ -1,0 +1,10 @@
+build/
+.gradle/
+.idea/
+.intellijPlatform/
+.kotlin/
+*.iml
+
+# Signing keys
+*.pem
+*.crt
