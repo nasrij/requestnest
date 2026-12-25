@@ -19,6 +19,9 @@ Or from a terminal (Git Bash on Windows): `scripts/release.sh minor --push`
 | `stable` | 1.3.0-beta.2 becomes 1.3.0 | finishing a beta |
 | `current` | 1.2.0 | tagging the version already in `gradle.properties` |
 
+The GitHub **Releases** page works too, if `gradle.properties` and `CHANGELOG.md` on `main` already have the new version:
+create a release there with a new tag, such as `v1.3.0`, and the plugin is published.
+
 The script updates `gradle.properties` and `CHANGELOG.md`, commits and tags. The release stops if the tag, the version and
 the changelog do not match, or if the tag is not on `main`.
 

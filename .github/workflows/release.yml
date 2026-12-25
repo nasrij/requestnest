@@ -88,5 +88,10 @@ jobs:
         run: |
           options=()
           case "$GITHUB_REF_NAME" in *-*) options+=(--prerelease) ;; esac
+          # It exists already when the tag was made on the Releases page.
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" build/distributions/*.zip --clobber
+            exit
+          fi
           gh release create "$GITHUB_REF_NAME" build/distributions/*.zip --verify-tag \
             --title "RequestNest ${GITHUB_REF_NAME#v}" --notes-file release-notes.md "${options[@]}"
