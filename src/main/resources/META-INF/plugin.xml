@@ -4,14 +4,35 @@
   <name>RequestNest - REST API Client</name>
   <!-- Gradle adds the version, vendor, IDE range and change notes. -->
   <description><![CDATA[
-    <p>Send and test HTTP requests without leaving the IDE.</p>
+    <p><b>RequestNest</b> is a REST and GraphQL API client inside your IDE. Send requests, check the responses and keep them next to your code, without an account or another app.</p>
+
+    <h3>Features</h3>
     <ul>
-      <li>Collections with folders, shared auth and variables, kept in the project or available in all projects</li>
-      <li>Environments, with secrets in the IDE password store</li>
-      <li>Params, headers, JSON, XML, form, multipart, GraphQL and file bodies</li>
-      <li>Response checks, values saved for later requests, and a collection runner</li>
-      <li>Import and export of Postman collections and environments, cURL import and code snippets</li>
+      <li><b>Every kind of request:</b> params, headers, auth, and JSON, XML, form, multipart, GraphQL or file bodies</li>
+      <li><b>Collections:</b> group requests in folders with shared auth and variables, for one project or for all projects</li>
+      <li><b>Environments:</b> switch between local, test and production, with secrets in the IDE password store</li>
+      <li><b>Checks without code:</b> test the status, time, headers or JSON of a response</li>
+      <li><b>Chained requests:</b> save a value from one response, such as a login token, and use it in the next request</li>
+      <li><b>Collection runner:</b> send all requests of a folder in order and see what passed</li>
+      <li><b>History</b> for each project</li>
+      <li><b>Import:</b> Postman collections (v2.0 and v2.1) and environments, and cURL commands pasted into the URL field</li>
+      <li><b>Export:</b> Postman files, and code for cURL, Java, Kotlin, Python and JavaScript</li>
     </ul>
+
+    <h3>Getting started</h3>
+    <ol>
+      <li>Open <b>RequestNest</b> in the left tool window bar.</li>
+      <li>Click <b>+</b>, then enter a URL or paste a cURL command.</li>
+      <li>Press <b>Ctrl+Enter</b> (<b>Cmd+Enter</b> on macOS) to send it.</li>
+    </ol>
+
+    <h3>Good to know</h3>
+    <ul>
+      <li>Your data stays on your computer. The plugin sends no usage statistics.</li>
+      <li>Scripts in Postman collections are kept for export, but not run.</li>
+    </ul>
+
+    <p>Postman is a trademark of its owner. RequestNest is an independent project and is not affiliated with Postman.</p>
   ]]></description>
 
   <depends>com.intellij.modules.platform</depends>
