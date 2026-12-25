@@ -1,7 +1,7 @@
 <idea-plugin>
   <!-- Never change the id after the first upload: the Marketplace would see another plugin. -->
   <id>dev.requestnest</id>
-  <name>RequestNest – REST API Client</name>
+  <name>RequestNest - REST API Client</name>
   <!-- Gradle adds the version, vendor, IDE range and change notes. -->
   <description><![CDATA[
     <p>Send and test HTTP requests without leaving the IDE.</p>

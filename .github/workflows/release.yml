@@ -30,6 +30,9 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v6
+        with:
+          # The downloaded IDEs are too large to cache.
+          cache-read-only: true
       - run: bash ./gradlew check buildPlugin verifyPlugin -PreleaseBuild=true
       - uses: actions/upload-artifact@v7
         with:
