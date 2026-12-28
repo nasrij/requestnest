@@ -5,6 +5,8 @@ Write changes under **Unreleased**. `scripts/release.sh` moves them to a version
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-28
+
 ### Changed
 
 - A clearer plugin description, with steps to get started.
