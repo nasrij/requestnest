@@ -8,7 +8,7 @@
 Send API requests, check the responses and keep them with your project, without leaving the IDE. You can bring your Postman
 collections with you.
 
-![A GET request with its parameters and the formatted JSON response](docs/images/send-requests.png)
+![Demo: paste a cURL command, send it, then run a whole collection](docs/images/demo.gif)
 
 ## Features
 
