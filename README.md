@@ -1,20 +1,54 @@
-# RequestNest – REST API Client
+# RequestNest
 
-An HTTP client inside IntelliJ-based IDEs, version 2025.3 or later.
+**A free REST and GraphQL client inside IntelliJ IDEA. No account, no cloud.**
+
+[![CI](https://github.com/nasrij/requestnest/actions/workflows/ci.yml/badge.svg)](https://github.com/nasrij/requestnest/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/nasrij/requestnest)](https://github.com/nasrij/requestnest/releases/latest)
+
+Send API requests, check the responses and keep them with your project, without leaving the IDE. You can bring your Postman
+collections with you.
+
+![A GET request with its parameters and the formatted JSON response](docs/images/send-requests.png)
+
+## Features
+
+- **All common requests:** params, headers, auth, and JSON, XML, form, multipart, GraphQL or file bodies
+- **Collections and environments** for one project, or shared by all your projects
+- **Checks without code** for status, time, headers and JSON
+- **Chained requests:** save a login token from one response and use it in the next request
+- **Collection runner:** send a whole folder in order and see what passed
+- **Secrets in the IDE password store**, not in a file
+- **Import** from Postman (v2.0 and v2.1) and cURL
+- **Export** to Postman, cURL, Java, Kotlin, Python and JavaScript
+
+| Check responses | Run a collection |
+|---|---|
+| ![Three passed checks below a request](docs/images/check-responses.png) | ![Four requests sent in order, all passed](docs/images/run-a-collection.png) |
 
 ## Install
 
-1. Open **Settings > Plugins**, click the gear icon and choose **Install Plugin from Disk…**
-2. Select the `requestnest` zip of a GitHub release and restart if the IDE asks.
-3. Open **RequestNest** in the left tool window bar.
+Works with IntelliJ IDEA 2025.3 or later, with or without an Ultimate subscription.
 
-### Coming from Dispatch
+**From the IDE:** open **Settings > Plugins > Marketplace**, search for **RequestNest** and click **Install**.
 
-RequestNest is the new name of Dispatch. Uninstall Dispatch, then install RequestNest. It copies your collections,
-environments, history and secrets the first time you open it in a project. The old `.dispatch` folders stay; delete them
-when everything is there.
+**From a file**, if you can't find it there yet: download the zip from the
+[latest release](https://github.com/nasrij/requestnest/releases/latest). Then open **Settings > Plugins**, click the gear icon
+and choose **Install Plugin from Disk…**
 
-## Use
+## First request
+
+1. Open **RequestNest** in the left tool window bar.
+2. Click **+**, then enter a URL or paste a cURL command.
+3. Press **Ctrl+Enter** (**Cmd+Enter** on macOS).
+
+Coming from Postman? Export your collection as v2.1, then click the import button in the RequestNest window.
+
+## Questions and ideas
+
+[Open an issue](https://github.com/nasrij/requestnest/issues) for a bug, a question or a feature you miss. For a bug, add your IDE
+version and the steps that cause it. Leave out tokens and passwords.
+
+## Tips
 
 - **+** adds a request. In the URL field you can also paste a whole cURL command.
 - **Ctrl+Enter** (Cmd+Enter on a Mac) sends the request.
@@ -40,6 +74,17 @@ when everything is there.
 - Cookies are kept per project, until the project is closed.
 - Tokens typed directly into a request are stored as plain text, so use a secret variable for those.
 
+## Not included
+
+Postman's JavaScript scripts are kept for export but not run. There is no OAuth 2 flow, WebSocket, gRPC, mock server
+or cloud sync.
+
+## Coming from Dispatch
+
+RequestNest is the new name of Dispatch. Uninstall Dispatch, then install RequestNest. It copies your collections,
+environments, history and secrets the first time you open it in a project. The old `.dispatch` folders stay; delete them
+when everything is there.
+
 ## Build from source
 
 Requires JDK 21.
@@ -52,11 +97,8 @@ Requires JDK 21.
 - `core/`: requests, variables, checks, import and export. No IDE code.
 - `ide/`: tool window, editors, dialogs and storage.
 
-## Not included
-
-Postman's JavaScript scripts are kept for export but not run. There is no OAuth 2 flow, WebSocket, gRPC, mock server
-or cloud sync.
-
 ## Licence
 
 All rights reserved. The code is public to read, but it is not open source. See [LICENSE](LICENSE).
+
+Postman is a trademark of its owner. RequestNest is independent and not affiliated with Postman.
