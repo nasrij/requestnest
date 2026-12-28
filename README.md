@@ -3,6 +3,7 @@
 **A free REST and GraphQL client inside IntelliJ IDEA. No account, no cloud.**
 
 [![CI](https://github.com/nasrij/requestnest/actions/workflows/ci.yml/badge.svg)](https://github.com/nasrij/requestnest/actions/workflows/ci.yml)
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/37773?label=Marketplace)](https://plugins.jetbrains.com/plugin/37773-requestnest--rest-api-client)
 [![Release](https://img.shields.io/github/v/release/nasrij/requestnest)](https://github.com/nasrij/requestnest/releases/latest)
 
 Send API requests, check the responses and keep them with your project, without leaving the IDE. You can bring your Postman
@@ -29,11 +30,11 @@ collections with you.
 
 Works with IntelliJ IDEA 2025.3 or later, with or without an Ultimate subscription.
 
-**From the IDE:** open **Settings > Plugins > Marketplace**, search for **RequestNest** and click **Install**.
+**From the IDE:** open **Settings > Plugins > Marketplace**, search for **RequestNest** and click **Install**. Or open the
+[Marketplace page](https://plugins.jetbrains.com/plugin/37773-requestnest--rest-api-client).
 
-**From a file**, if you can't find it there yet: download the zip from the
-[latest release](https://github.com/nasrij/requestnest/releases/latest). Then open **Settings > Plugins**, click the gear icon
-and choose **Install Plugin from Disk…**
+**From a file:** download the zip from the [latest release](https://github.com/nasrij/requestnest/releases/latest). Then open
+**Settings > Plugins**, click the gear icon and choose **Install Plugin from Disk…**
 
 ## First request
 
